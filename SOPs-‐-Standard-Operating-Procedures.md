@@ -1,0 +1,32 @@
+# Bread and Butter
+JCom started as an infantry first community, so we do what we can to support infantry, **including helping out our Infantry Squad Leaders as Fire Team Leaders**. The entire game hinges on support of infantry, as it is only infantry that can capture objectives.
+
+### Once our JCom SL is comfortable with his fire team leaders, _only_ then can we branch out to other squads, all while supporting our main Infantry Squad.
+###     
+# Squad Composition
+### Two Fireteams: Bravo and Charlie
+The Main Infantry Squad should consist of 2 fireteams, each able to operate independently of one another, so as to accomplish objectives by themselves and assist one another in larger engagements.  The basic composition is as follows:
+| **Fireteam** | **Kit** |
+| ------------- |:-------------:|
+| Bravo FTL | Rifleman |
+| Bravo | Medic |
+| Bravo | (Light) Anti-Tank |
+| Bravo | Variable |
+| Charlie FTL | Rifleman |
+| Charlie | Medic |
+| Charlie | (Heavy) Anti-Tank |
+| Charlie | Variable |
+
+### Fireteam Leader (FTL)
+Each FTL should be a rifleman so as to keep the FT supplied with ammo, particularly the medic with bandages and AT with rounds.  For obvious reasons this helps the FT last longer in engagements.  The FTL is responsible for keeping the FT close together; cohesive.
+
+### Medic
+The Medic keeps their FT alive and healthy FIRST, and only helps others when the FT is stationary and only out of abundance.  The medic is ideally a dick, yelling at their FT and the rest of the Squad to space out.
+
+### Anti-Tank (AT)
+The AT member is often found much further away from the FT.  Reign them in.  Ideally 
+
+# Logistics
+# Item 3
+    1. Item 3a
+    2. Item 3b
