@@ -6,6 +6,6 @@ If you're new to Squad, welcome, new players are great, we only care about effor
 
 Again, if you want to run off and do your own thing, this is not the squad and arguably not the game for you.  If you run off, you'll get one warning after this, and then we'll kick you. We want to play this game in a certain way, and if you're here, we assume you want to play in the same way.  If that's not for you leave now, there's no hard feelings, but we do hope you'll stay.
 
-[ ] Fireteam leaders, confirm logi loadout, SOP, 12-18.
+Fireteam leaders, confirm logi loadout, SOP, 12-18.
 
 
