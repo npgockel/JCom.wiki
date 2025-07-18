@@ -6,7 +6,13 @@ Once our JCom SL is comfortable with his fire team leaders, _only_ then can we b
 ###     
 # Squad Composition
 ### Two Fireteams: Bravo and Charlie
-The Main Infantry Squad should consist of 2 fireteams, each able to operate independently of one another, so as to accomplish objectives by themselves and assist one another in larger engagements.  The basic composition is as follows:
+The Main Infantry Squad should consist of 2 fireteams (FT), each able to operate independently of one another, so as to accomplish objectives by themselves and assist one another in larger engagements.
+
+The Bravo element is primarily for, but not limited to, security, reconnaissance, and maneuver.  It will be the lighter of the two FTs in terms of firepower.
+
+The Charlie element is primarily for, but not limited to, construction, base-of-fire, and logistics.  It is the support element.
+
+### Basic Composition
 | **Fireteam** | **Kit** |
 | ------------- |:-------------:|
 | Bravo FTL | Rifleman |
@@ -25,7 +31,10 @@ Each FTL should be a rifleman so as to keep the FT supplied with ammo, particula
 The Medic keeps their FT alive and healthy FIRST, and only helps others when the FT is stationary and only out of abundance.  The medic is ideally a dick, yelling at their FT and the rest of the Squad to space out.
 
 ### Anti-Tank (AT)
-The AT member is often found much further away from the FT.  Reign them in.  Ideally 
+The AT member is often found much further away from the FT.  Reign them in.  Ideally the FTL will operate with the AT keep ammo ready and even draw fire away from the AT.
+
+### Variable Kit
+This kit will be decided either by the SL or by the FTL. 
 
 # Logistics
 # Item 3
