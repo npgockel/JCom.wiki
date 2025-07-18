@@ -1,7 +1,8 @@
 # Bread and Butter
 JCom started as an infantry first community, so we do what we can to support infantry, **including helping out our Infantry Squad Leaders as Fire Team Leaders**. The entire game hinges on support of infantry, as it is only infantry that can capture objectives.
 
-### Once our JCom SL is comfortable with his fire team leaders, _only_ then can we branch out to other squads, all while supporting our main Infantry Squad.
+### Minimum
+Once our JCom SL is comfortable with his fire team leaders, _only_ then can we branch out to other squads, all while supporting our main Infantry Squad.
 ###     
 # Squad Composition
 ### Two Fireteams: Bravo and Charlie
