@@ -1,11 +1,27 @@
-Welcome to the JCom Squad, where we do light-milsim.  If you're in this squad that means you have a mic and use it, you want to follow orders, and you stay close to the squad unless ordered otherwise.  We run two fireteams, with two medic kits, and two anti-tank kits.  The last kit will be chosen by your fireteam leader.
+Welcome to the JCom Squad – Light Milsim Done Right
 
-In this squad, like most squads, after the round starts you will only use local chat, unless it's an emergency.  This does two important things. It keeps comms clear so I can hear Squad Lead Comms, and it means that your will be able to take care of your fireteam and our squad more effectively.  Plus it allows us to mess around without gumming up the comms.
+If you’re in this squad, it means a few things:
 
-If you're new to Squad, welcome, new players are great, we only care about effort.  If you don't know iwhther you're in local voice range or not, check the bottom left of your screen where you should see our squad roster.  If you don't, the default key is Yankee, Y.  When you are in local voice range, next to each name there will be a speaker icon, which will fade away the further away you are.  If it dissapears, you are out of local voice range.
+* You have a working mic, and you actually use it.
 
-Again, if you want to run off and do your own thing, this is not the squad and arguably not the game for you.  If you run off, you'll get one warning after this, and then we'll kick you. We want to play this game in a certain way, and if you're here, we assume you want to play in the same way.  If that's not for you leave now, there's no hard feelings, but we do hope you'll stay.
+* You’re here to follow orders and stay with the team unless told otherwise.
 
-Fireteam leaders, confirm logi loadout, SOP, 12-18.
+* You're ready to work within a structured unit.
 
+We operate two fireteams, each equipped with a medic and anti-tank kit. The final kit in each fireteam will be selected by your FTL based on mission needs.
 
+**Comms Discipline**
+Once the round begins, local voice only — unless it’s an emergency. This keeps our comms clean so I can hear Squad Lead, and it helps each fireteam operate more effectively. It also gives us room to joke around without cluttering up command traffic.
+
+**New to Squad?**
+Welcome — we love new players. We don’t care how much experience you have, only that you try.
+To check if you’re in local voice range, look in the bottom left for our squad list. If you don’t see it, press Y (default key). A speaker icon will appear next to names within range and fade as you move away. No icon = you’re out of range.
+
+**Stay With the Squad**
+If you’re the type who likes to run solo — this isn’t the squad for you. Possibly not even the game.
+If you go off on your own, you’ll get one warning. After that, you’ll be kicked.
+We play Squad a certain way, and if you’re here, we assume you’re on board with that.
+If not, no hard feelings — feel free to leave now. But we hope you stick around.
+
+Fireteam Leaders:
+Confirm logi loadout and standard operating procedures (SOP), channels 12–18.
