@@ -37,6 +37,9 @@ The AT member is often found much further away from the FT.  Reign them in.  Ide
 This kit will be decided either by the SL or by the FTL. 
 
 # Logistics
+### Standard Faction Loadout
+Truck with 3000 logisitic capacity = 1200 Ammo / 1800 Build
+A Truck with 2000 Logistic Capacity = 800 Ammo / 1200 Build
 # Item 3
     1. Item 3a
     2. Item 3b
