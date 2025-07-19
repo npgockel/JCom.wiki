@@ -1,4 +1,4 @@
-Welcome to the JCom Squad, where we do light-milsim.  If you're in this squad that means you have a mic a nd use it, you want to follow orders, and you stay close to the squad unless ordered otherwise.  We run two fireteams, with two medic kits, and two anti-tank kits.  The last kit will be chosen by your fireteam leader.
+Welcome to the JCom Squad, where we do light-milsim.  If you're in this squad that means you have a mic and use it, you want to follow orders, and you stay close to the squad unless ordered otherwise.  We run two fireteams, with two medic kits, and two anti-tank kits.  The last kit will be chosen by your fireteam leader.
 
 In this squad, like most squads, after the round starts you will only use local chat, unless it's an emergency.  This does two important things. It keeps comms clear so I can hear Squad Lead Comms, and it means that your will be able to take care of your fireteam and our squad more effectively.  Plus it allows us to mess around without gumming up the comms.
 
