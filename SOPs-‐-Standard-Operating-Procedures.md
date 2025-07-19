@@ -13,12 +13,15 @@ The Bravo element is primarily for, but not limited to, security, reconnaissance
 The Charlie element is primarily for, but not limited to, construction, base-of-fire, and logistics.  It is the support element.
 
 ### Basic Composition
-| **Fireteam** | **Kit** |
+| **Fireteam** | **Kit** | 
 | ------------- |:-------------:|
 | Bravo FTL | Rifleman |
 | Bravo | Medic |
 | Bravo | (Light) Anti-Tank |
 | Bravo | Variable |
+
+| **Fireteam** | **Kit** | 
+| ------------- |:-------------:|
 | Charlie FTL | Rifleman |
 | Charlie | Medic |
 | Charlie | (Heavy) Anti-Tank |
