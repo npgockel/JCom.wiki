@@ -1,1 +1,1 @@
-Welcome to the JCom wiki!
+Welcome to the Rally On Me wiki!
