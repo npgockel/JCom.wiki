@@ -1,4 +1,4 @@
-Welcome to the JCom Squad – Light Milsim Done Right
+Welcome to the ROM Squad – Light Milsim Done Right
 
 If you’re in this squad, it means a few things:
 
